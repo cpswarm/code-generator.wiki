@@ -48,5 +48,5 @@ This information is used by the Code Generator to correctly parse the content of
 ```
 In the example above the Takeoff state is linked with a takeoff function exposing a [ROS action](http://wiki.ros.org/actionlib) as interface.
 
-More details on how to describe ROS functionalities are presented [here](ROS-Interfaces-Description).
+More details on how to describe ROS functionalities are presented [here](ROS-Interfaces-Description.md).
 
