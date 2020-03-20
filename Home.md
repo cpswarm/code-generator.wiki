@@ -8,7 +8,6 @@ The *CPSwarm Code Generator* is one of the component of the *CPSwarm Workbench* 
 1.  [Concepts](#1-concepts)
 2.  [Components](#2-components)
 3.  [SCXML Extension](#3-scxml-cpswarm-extension)
-4.  [Example](#4-example)
 
 ## 1. Concepts
 The current implementation of *CPSwarm Code Generator* supports the generation of code starting from the description of an algorithm in the form of a **Finite State Machine** (FSM). This state machine can be provided as input to the *Code Generator* using a standard data format called [SCXML](https://www.w3.org/TR/scxml/).
@@ -33,4 +32,3 @@ A template-based code generator can be described by his 4 main components:
 
 ## 3. SCXML - CPSwarm Extension
 
-## 4. Example
