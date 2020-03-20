@@ -1,7 +1,7 @@
 The *CPSwarm Code Generator* is one of the component of the *CPSwarm Workbench* and is responsible to translate design-level modelled behaviours into concrete, executable code. Such executable code rely on a set of libraries and functionalities, that can be executed by the robot and whose APIs are equivalent among the different supported platforms, called *CPSwarm Abstraction Library*.
 
 <div align="center">
-  <img src="uploads/4048604607a6df23593b07c069533e1c/Abstraction_Library_Design2.png" width="500" />
+  <img src="images/home/Abstraction_Library_Design2.png" width="500" />
 </div>
 
 # Contents
@@ -18,7 +18,7 @@ Indeed, the template-based generation pattern applies to all the cases in which 
 
 ## 2. Components
 <div align="center">
-  <img src="uploads/5e656bc979c550bc094286ca75ac5f91/CG.png" width="450" />
+  <img src="images/home/CG.png" width="450" />
 </div>
 
 A template-based code generator can be described by his 4 main components:
