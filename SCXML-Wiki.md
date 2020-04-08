@@ -7,7 +7,7 @@ The most basic state machine concepts are **<state>** and **<transition>**. Each
 In the following example, the system will transition to *askForNewTask* when event *completed* occurs, but will transition to *errorRoutine* if event *failed* occurs.
 
 ```xml
-<state id=doTask">
+<state id="doTask">
    <transition event="completed" target="askForNewTask"/>
    <transition event="failed" target="errorRoutine"/>
 </state>
