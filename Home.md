@@ -7,7 +7,7 @@ The *CPSwarm Code Generator* is one of the component of the *CPSwarm Workbench* 
 # Contents
 1.  [Concepts](#1-concepts)
 2.  [Components](#2-components)
-3.  [SCXML Extension](#3-scxml-cpswarm-extension)
+3.  [SCXML Extension](#3-scxml---cpswarm-extension)
 
 ## 1. Concepts
 The current implementation of *CPSwarm Code Generator* supports the generation of code starting from the description of an algorithm in the form of a **Finite State Machine** (FSM). This state machine can be provided as input to the *Code Generator* using a standard data format called [SCXML](https://www.w3.org/TR/scxml/). More specifically, the generated state machine implementation relies on the [SMACH library](http://wiki.ros.org/smach), a Python-based project that let easily implement and execute State Machine-designed algorithm. The choice has fallen to this library not only for his extreme simplicity and scalability, but also for his direct integration with [ROS](https://www.ros.org/about-ros/).
